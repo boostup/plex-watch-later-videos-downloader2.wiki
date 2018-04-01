@@ -2,7 +2,7 @@
 
 ## Features
 
-- [ ] Show video download progress in the console
+- [ ] Show video download progress in the console (=>https://github.com/fent/node-ytdl-core/blob/master/example/progress.js)
     - This must be a new method in the '@boostup/plex-api' npm package
 - [ ] Run a LAN service so that I can trigger from my phone the downloading of videos:
     - [ ] via a web page on my LAN server:
